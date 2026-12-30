@@ -1,6 +1,6 @@
 [project]
 name = "nonebot-plugin-llbot-alert"
-version = "0.1.0"
+version = "0.1.1"
 description = "LLBot 状态告警插件：从 OneBot 心跳抽取账号状态检测账号异常，并在连接断开/心跳静默时检测服务异常，通过 SMTP 发送告警与恢复邮件"
 keywords = ["nonebot2", "nonebot", "llbot", "onebot", "alert", "monitor"]
 readme = "README.md"
